@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Equilibreuse" version="4">
+  <OBJECT>
+    <ID name="Equilibreuse" mc="Infrastructure.DiagramSet" uid="278aae08-4b08-4ad4-81ba-ca77734e450b"/>
+    <PID name="Equilibreuse" mc="Standard.Project" uid="c6f03cb6-559b-43c6-888d-9cc563eb9397"/>
+    <ATTRIBUTES>
+      <ATT name="Name"><![CDATA[Equilibreuse]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

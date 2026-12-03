@@ -1,0 +1,4 @@
+#ifndef FABRIQUERCODE_H
+#define FABRIQUERCODE_H
+
+#endif // FABRIQUERCODE_H

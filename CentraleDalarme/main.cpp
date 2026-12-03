@@ -1,11 +1,9 @@
-#include "clavier.h"
-
+#include "centraledalarme.h"
 #include <QApplication>
 
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
-    Clavier w;
-    w.show();
+    CentraleDalarme laCentrale;
     return QApplication::exec();
 }

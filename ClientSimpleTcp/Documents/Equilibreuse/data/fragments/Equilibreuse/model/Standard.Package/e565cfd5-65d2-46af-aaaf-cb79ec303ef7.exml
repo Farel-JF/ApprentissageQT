@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="equilibreuse" version="4">
+  <OBJECT>
+    <ID name="equilibreuse" mc="Standard.Package" uid="e565cfd5-65d2-46af-aaaf-cb79ec303ef7"/>
+    <PID name="Equilibreuse" mc="Standard.Project" uid="c6f03cb6-559b-43c6-888d-9cc563eb9397"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[equilibreuse]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="State Machine" mc="Standard.StateMachine" uid="8bede6cd-af5b-47e5-98f3-936a8400356a"/>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="Etudiant" mc="Standard.Actor" uid="2715d823-9270-4282-a605-8b948f02943d"/>
+        <COMPID name="Prendre origine" mc="Standard.UseCase" uid="5a0ffcce-c12e-4d5e-adc4-b3915f9b3018"/>
+        <COMPID name="Réaliser une experience" mc="Standard.UseCase" uid="fedfc5c5-8fdc-41fb-8978-543ab265b359"/>
+        <COMPID name="Afficher graphiquement les courbes" mc="Standard.UseCase" uid="a36efdf0-0c8a-4492-aefd-ea49f0d14e67"/>
+        <COMPID name="Acquérir des données" mc="Standard.UseCase" uid="dfb23b93-98b6-49a9-b227-2d96e50f5a6b"/>
+        <COMPID name="Ajuster la vitesse du moteur" mc="Standard.UseCase" uid="76d62fc2-47df-4a86-8853-2ffb1208e0a2"/>
+        <COMPID name="Surveiller l'état du capot" mc="Standard.UseCase" uid="4025c328-abf6-44fb-9733-d4cd6339c906"/>
+        <COMPID name="Système expérimental d'équilibrage" mc="Standard.Actor" uid="8c5e7e16-184c-40c9-9a88-2d5ce4780e7f"/>
+        <COMPID name="Equilibreuse" mc="Standard.Class" uid="2167cf1a-11e7-4a47-ab3b-948afa075d32"/>
+        <COMPID name="Capot" mc="Standard.Class" uid="27ff2c46-08a3-4e38-b09f-78b58ccd491d"/>
+        <COMPID name="Codeur" mc="Standard.Class" uid="a29b05af-abf4-43d6-aa50-e3a508911648"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Diagramme de cas d'utilisation equilibreuse" mc="Standard.UseCaseDiagram" uid="b1b51388-c2cf-483c-b39c-823a5048ca01"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

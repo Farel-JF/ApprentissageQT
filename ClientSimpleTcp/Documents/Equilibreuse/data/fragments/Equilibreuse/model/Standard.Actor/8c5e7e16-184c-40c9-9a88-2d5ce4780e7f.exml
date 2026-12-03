@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Système expérimental d'équilibrage" version="4">
+  <OBJECT>
+    <ID name="Système expérimental d'équilibrage" mc="Standard.Actor" uid="8c5e7e16-184c-40c9-9a88-2d5ce4780e7f"/>
+    <PID name="equilibreuse" mc="Standard.Package" uid="e565cfd5-65d2-46af-aaaf-cb79ec303ef7"/>
+    <ATTRIBUTES>
+      <ATT name="IsElementary">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Système expérimental d'équilibrage]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

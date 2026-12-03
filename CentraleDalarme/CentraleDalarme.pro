@@ -1,4 +1,4 @@
-QT += widgets
+QT += widgets qml
 
 CONFIG += c++17
 
@@ -7,19 +7,23 @@ CONFIG += c++17
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
-    detecteur.cpp \
+     detecteur.cpp \
     detecteurtemporise.cpp \
+    code.cpp \
+    centraledalarme.cpp \
     main.cpp \
     clavier.cpp
 
 HEADERS += \
-    clavier.h \
     detecteur.h \
-    detecteurtemporise.h
+    detecteurtemporise.h \
+    code.h \
+    centraledalarme.h \
+    clavier.h
 
 FORMS += \
-    clavier.ui \
-    detecteur.ui
+    detecteur.ui \
+     clavier.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
